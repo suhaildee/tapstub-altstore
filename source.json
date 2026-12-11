@@ -29,8 +29,7 @@
           "size": 15717010,
           "minOSVersion": "16.4"
         }
-      ],
-      "appPermissions": { "entitlements": [], "privacy": {} }
+      ]
     }
   ],
   "news": []
