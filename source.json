@@ -1,0 +1,37 @@
+{
+  "name": "TapStub",
+  "identifier": "com.tapstub.source",
+  "sourceURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/source.json",
+  "subtitle": "TapStub test builds",
+  "description": "Test builds of TapStub for iPhone.",
+  "iconURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/icon.png",
+  "tintColor": "#1F8A70",
+  "apps": [
+    {
+      "name": "TapStub",
+      "bundleIdentifier": "com.tapstub.app",
+      "developerName": "Dee",
+      "subtitle": "Log tap-to-pay purchases for taxes",
+      "localizedDescription": "TapStub logs your tap-to-pay purchases and sorts them into business and personal for tax time. Test build from main, 11 Dec 2026.",
+      "iconURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/icon.png",
+      "tintColor": "#1F8A70",
+      "version": "1.0.0",
+      "versionDate": "2026-12-11",
+      "downloadURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/builds/TapStub-1.0.0-1.ipa",
+      "size": 15717010,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-11T20:34:00Z",
+          "localizedDescription": "Build from main (undo, quick actions, refunds, receipt scanning, foldables).",
+          "downloadURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/builds/TapStub-1.0.0-1.ipa",
+          "size": 15717010,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": { "entitlements": [], "privacy": {} }
+    }
+  ],
+  "news": []
+}
