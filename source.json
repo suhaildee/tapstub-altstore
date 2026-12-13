@@ -18,7 +18,7 @@
       "version": "1.0.0",
       "versionDate": "2026-12-13",
       "downloadURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/builds/TapStub-1.0.0-2.ipa",
-      "size": 15668962,
+      "size": 15668936,
       "versions": [
         {
           "version": "1.0.0",
@@ -26,7 +26,7 @@
           "date": "2026-12-13T01:37:00Z",
           "localizedDescription": "New green Lock Screen card and Dynamic Island for tap payments (fixes the blank black bar), and a shop name sent twice by the Shortcut now shows once.",
           "downloadURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/builds/TapStub-1.0.0-2.ipa",
-          "size": 15668962,
+          "size": 15668936,
           "minOSVersion": "16.4"
         },
         {
