@@ -12,14 +12,23 @@
       "bundleIdentifier": "com.tapstub.app",
       "developerName": "Dee",
       "subtitle": "Log tap-to-pay purchases for taxes",
-      "localizedDescription": "TapStub logs your tap-to-pay purchases and sorts them into business and personal for tax time. Test build 3, 13 Dec 2026.",
+      "localizedDescription": "TapStub logs your tap-to-pay purchases and sorts them into business and personal for tax time. Test build 24, 16 Dec 2026.",
       "iconURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/icon.png",
       "tintColor": "#1F8A70",
       "version": "1.0.0",
-      "versionDate": "2026-12-13",
-      "downloadURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/builds/TapStub-1.0.0-build3.ipa",
-      "size": 15672983,
+      "versionDate": "2026-12-16",
+      "downloadURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/builds/TapStub-1.0.0-build24.ipa",
+      "size": 15676596,
       "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "24",
+          "date": "2026-12-16T19:05:00Z",
+          "localizedDescription": "Apple Pay taps that arrive without an amount (often transit fares) are now kept and shown on Home to add the amount, instead of being lost. Wallet Logging shows when the last tap arrived. New Payment offers Add again for payments you make often.",
+          "downloadURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/builds/TapStub-1.0.0-build24.ipa",
+          "size": 15676596,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "3",
