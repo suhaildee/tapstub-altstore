@@ -12,14 +12,23 @@
       "bundleIdentifier": "com.tapstub.app",
       "developerName": "Dee",
       "subtitle": "Log tap-to-pay purchases for taxes",
-      "localizedDescription": "TapStub logs your tap-to-pay purchases and sorts them into business and personal for tax time. Test build 24, 16 Dec 2026.",
+      "localizedDescription": "TapStub logs your tap-to-pay purchases and sorts them into business and personal for tax time. Test build 25, 16 Dec 2026.",
       "iconURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/icon.png",
       "tintColor": "#1F8A70",
       "version": "1.0.0",
       "versionDate": "2026-12-16",
-      "downloadURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/builds/TapStub-1.0.0-build24.ipa",
-      "size": 15676596,
+      "downloadURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/builds/TapStub-1.0.0-build25.ipa",
+      "size": 15477660,
       "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "25",
+          "date": "2026-12-16T20:20:00Z",
+          "localizedDescription": "Amounts written with a decimal comma are read correctly, so 12,50 is 12.50 rather than 1,250. Wallet Logging setup steps are clearer and list what isn't logged. Includes everything from build 24.",
+          "downloadURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/builds/TapStub-1.0.0-build25.ipa",
+          "size": 15477660,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "24",
