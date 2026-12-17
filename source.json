@@ -12,14 +12,23 @@
       "bundleIdentifier": "com.tapstub.app",
       "developerName": "Dee",
       "subtitle": "Log tap-to-pay purchases for taxes",
-      "localizedDescription": "TapStub logs your tap-to-pay purchases and sorts them into business and personal for tax time. Test build 25, 16 Dec 2026.",
+      "localizedDescription": "TapStub logs your tap-to-pay purchases and sorts them into business and personal for tax time. Test build 26, 17 Dec 2026.",
       "iconURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/icon.png",
       "tintColor": "#1F8A70",
       "version": "1.0.0",
-      "versionDate": "2026-12-16",
-      "downloadURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/builds/TapStub-1.0.0-build25.ipa",
-      "size": 15477660,
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/builds/TapStub-1.0.0-build26.ipa",
+      "size": 15482644,
       "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "26",
+          "date": "2026-12-17T00:40:00Z",
+          "localizedDescription": "New Report a Problem in Settings: describe what went wrong, optionally add an email and a screenshot, no sign-in needed. Includes everything from build 25.",
+          "downloadURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/builds/TapStub-1.0.0-build26.ipa",
+          "size": 15482644,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "25",
