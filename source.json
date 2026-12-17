@@ -12,14 +12,23 @@
       "bundleIdentifier": "com.tapstub.app",
       "developerName": "Dee",
       "subtitle": "Log tap-to-pay purchases for taxes",
-      "localizedDescription": "TapStub logs your tap-to-pay purchases and sorts them into business and personal for tax time. Test build 26, 17 Dec 2026.",
+      "localizedDescription": "TapStub logs your tap-to-pay purchases and sorts them into business and personal for tax time. Test build 27, 17 Dec 2026.",
       "iconURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/icon.png",
       "tintColor": "#1F8A70",
       "version": "1.0.0",
       "versionDate": "2026-12-17",
-      "downloadURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/builds/TapStub-1.0.0-build26.ipa",
-      "size": 15482644,
+      "downloadURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/builds/TapStub-1.0.0-build27.ipa",
+      "size": 16010716,
       "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "27",
+          "date": "2026-12-17T16:30:00Z",
+          "localizedDescription": "New animations: rolling totals, 3D card pictures with sparkles, cards that open into Insights, and a highlight that slides between months. Includes everything from build 26.",
+          "downloadURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/builds/TapStub-1.0.0-build27.ipa",
+          "size": 16010716,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "26",
