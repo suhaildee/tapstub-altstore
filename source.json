@@ -12,14 +12,23 @@
       "bundleIdentifier": "com.tapstub.app",
       "developerName": "Dee",
       "subtitle": "Log tap-to-pay purchases for taxes",
-      "localizedDescription": "TapStub logs your tap-to-pay purchases and sorts them into business and personal for tax time. Test build 28, 17 Dec 2026.",
+      "localizedDescription": "TapStub logs your tap-to-pay purchases and sorts them into business and personal for tax time. Test build 29, 18 Dec 2026.",
       "iconURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/icon.png",
       "tintColor": "#1F8A70",
       "version": "1.0.0",
-      "versionDate": "2026-12-17",
-      "downloadURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/builds/TapStub-1.0.0-build28.ipa",
-      "size": 16024942,
+      "versionDate": "2026-12-18",
+      "downloadURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/builds/TapStub-1.0.0-build29.ipa",
+      "size": 16030236,
       "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "29",
+          "date": "2026-12-18T21:41:03Z",
+          "localizedDescription": "Card names that run into the shop name are now split out by known bank and card names, while shops like TD Garden stay whole. Fixing an unusual card once in the Card field fixes later payments with it. Includes everything from build 28.",
+          "downloadURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/builds/TapStub-1.0.0-build29.ipa",
+          "size": 16030236,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "28",
