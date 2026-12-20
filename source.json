@@ -12,14 +12,23 @@
       "bundleIdentifier": "com.tapstub.app",
       "developerName": "Dee",
       "subtitle": "Log tap-to-pay purchases for taxes",
-      "localizedDescription": "TapStub logs your tap-to-pay purchases and sorts them into business and personal for tax time. Test build 29, 18 Dec 2026.",
+      "localizedDescription": "TapStub logs your tap-to-pay purchases and sorts them into business and personal for tax time. Test build 30, 20 Dec 2026.",
       "iconURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/icon.png",
       "tintColor": "#1F8A70",
       "version": "1.0.0",
-      "versionDate": "2026-12-18",
-      "downloadURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/builds/TapStub-1.0.0-build29.ipa",
-      "size": 16030236,
+      "versionDate": "2026-12-20",
+      "downloadURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/builds/TapStub-1.0.0-build30.ipa",
+      "size": 16035965,
       "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "30",
+          "date": "2026-12-20T17:48:58Z",
+          "localizedDescription": "The Home screen now shows your top spending this month, payments that still need a category with one-tap category buttons, a countdown to your tax deadline, and your recent payments. Includes everything from build 29.",
+          "downloadURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/builds/TapStub-1.0.0-build30.ipa",
+          "size": 16035965,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "29",
