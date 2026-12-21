@@ -12,14 +12,23 @@
       "bundleIdentifier": "com.tapstub.app",
       "developerName": "Dee",
       "subtitle": "Log tap-to-pay purchases for taxes",
-      "localizedDescription": "TapStub logs your tap-to-pay purchases and sorts them into business and personal for tax time. Test build 30, 20 Dec 2026.",
+      "localizedDescription": "TapStub logs your tap-to-pay purchases and sorts them into business and personal for tax time. Test build 31, 21 Dec 2026.",
       "iconURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/icon.png",
       "tintColor": "#1F8A70",
       "version": "1.0.0",
-      "versionDate": "2026-12-20",
-      "downloadURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/builds/TapStub-1.0.0-build30.ipa",
-      "size": 16035965,
+      "versionDate": "2026-12-21",
+      "downloadURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/builds/TapStub-1.0.0-build31.ipa",
+      "size": 16040455,
       "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "31",
+          "date": "2026-12-21T20:38:31Z",
+          "localizedDescription": "Personal payments at well-known supermarkets, gas stations, restaurants and other chains now get their category by themselves. Business ones offer the matching tax category as the first button on Home. Personal payments left in Other now show under Needs a category. Includes everything from build 30.",
+          "downloadURL": "https://raw.githubusercontent.com/suhaildee/tapstub-altstore/main/builds/TapStub-1.0.0-build31.ipa",
+          "size": 16040455,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "30",
